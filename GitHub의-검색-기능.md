@@ -1,5 +1,3 @@
-# GitHub의 검색 기능
-
 ## 1. Go To File
 <img width="603" alt="image" src="https://user-images.githubusercontent.com/70525735/186308072-6822cd0d-4e71-44a4-9a43-be2db88d9824.png">
 

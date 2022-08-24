@@ -5,13 +5,13 @@
 
 ## 2. Repository 검색
 
-- Awesome 키워드
+- `awesome` 키워드 (ex: awesome python)
 
 ### 기본 검색
-- in:name : 리포지토리 이름
-- in:description : 리포지토리 설명
-- in:readme : README 내용
-- repo:owner/name : 리포지토리의 Pull Name (ex: dustCoding/apple)
+- `in:name` : 리포지토리 이름
+- `in:description` : 리포지토리 설명
+- `in:readme` : README 내용
+- `repo:owner/name` : 리포지토리의 Pull Name (ex: repo:dustCoding/apple)
 
 2.2 사용자 또는 조직의 저장소 내에서 검색하기
 
